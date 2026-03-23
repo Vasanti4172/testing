@@ -1,2 +1,2 @@
 # testing
-Explore new tricks.
+Explore new tricks of github.
